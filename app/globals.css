@@ -1,0 +1,28 @@
+/* DegenLlama flashy theme */
+:root {
+  --bg: #0b0f17;
+  --card: #121826;
+  --accent: #7ef9c6;
+  --accent2: #a16bff;
+  --text: #e7f2ff;
+  --muted: #7b8aa0;
+}
+
+* { box-sizing: border-box; }
+html, body { padding: 0; margin: 0; background: radial-gradient(1200px 800px at 70% -10%, rgba(161,107,255,0.15), transparent), var(--bg); color: var(--text); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial; }
+
+.card {
+  background: linear-gradient(180deg, rgba(18,24,38,0.9), rgba(18,24,38,0.7));
+  border: 1px solid rgba(126,249,198,0.2);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(161,107,255,0.2);
+}
+
+.grid { display: grid; gap: 20px; }
+
+h1 { font-size: 34px; margin: 10px 0 20px; }
+h2 { font-size: 20px; margin: 0 0 10px; color: var(--accent); }
+.stat { font-size: 28px; font-weight: 700; }
+.badge { background: rgba(126,249,198,0.12); color: var(--accent); padding: 6px 10px; border-radius: 999px; font-size: 12px; border: 1px solid rgba(126,249,198,0.3); }
+.neon { text-shadow: 0 0 8px rgba(126,249,198,0.65); }
